@@ -1,0 +1,169 @@
+@font-face {
+  font-family: "Barlow Condensed";
+  font-weight: 600;
+  font-display: swap;
+  src: url("vendor/barlow-condensed-600.woff2") format("woff2");
+}
+
+:root {
+  color-scheme: light dark;
+  --paper: #f3f5f1;
+  --raised: #ffffff;
+  --line: #cfd6cd;
+  --text: #17211d;
+  --quiet: #56635c;
+  --ink: #3b33a8;          /* stamp-pad violet: only for things you collected or can press */
+  --on-ink: #ffffff;
+  --wash: #e6e5f5;
+  --error: #a3261b;
+  --signs: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --nav: calc(58px + env(safe-area-inset-bottom));
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #131a18;
+    --raised: #1d2623;
+    --line: #37433e;
+    --text: #e8ede9;
+    --quiet: #a1aea7;
+    --ink: #a9a3ff;
+    --on-ink: #17143f;
+    --wash: #2a2950;
+    --error: #ff9d92;
+  }
+  .leaflet-tile-pane { filter: brightness(.72) contrast(1.08); }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { height: 100%; margin: 0; }
+body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) var(--nav);
+  background: var(--paper);
+  color: var(--text);
+  font: 16px/1.45 system-ui, sans-serif;
+}
+h2, p, ul { margin: 0; }
+a { color: var(--ink); }
+button, input { font: inherit; color: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.quiet { color: var(--quiet); font-size: .875rem; }
+
+main { position: relative; min-height: 0; }
+main > section { position: absolute; inset: 0; overflow-y: auto; background: var(--paper); visibility: hidden; }
+body[data-view="karte"] #karte, body[data-view="liste"] #liste, body[data-view="heft"] #heft { visibility: visible; }
+
+nav { display: flex; background: var(--raised); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom); }
+nav a {
+  flex: 1; display: grid; justify-items: center; align-content: center; gap: 2px;
+  color: var(--quiet); text-decoration: none; font-size: .8125rem;
+}
+nav a[aria-current] { color: var(--ink); font-weight: 600; }
+nav a:focus-visible { outline-offset: -3px; }
+svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Map */
+#karte { overflow: hidden; isolation: isolate; }
+#map { position: absolute; inset: 0; background: var(--paper); font: inherit; }
+.round {
+  position: absolute; z-index: 1000; right: 12px; bottom: 32px; width: 48px; height: 48px;
+  display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; background: var(--raised);
+}
+.round[aria-busy="true"] svg { animation: pulse 1s infinite alternate; }
+@keyframes pulse { to { opacity: .25; } }
+.pin { display: grid; place-items: center; }
+.pin span {
+  display: grid; place-items: center; width: 11px; height: 11px; border-radius: 50%;
+  background: #fff; border: 2.5px solid #17211d; color: #17211d; font: 600 0/1 var(--signs);
+}
+.pin.done span { background: #3b33a8; border-color: #fff; color: #fff; box-shadow: 0 0 0 1.5px #3b33a8; }
+.near .pin span { width: 30px; height: 30px; font-size: 15px; }
+.pin.active span { outline: 4px solid #ffb400; }
+.me { border-radius: 50%; background: #0a72d8; border: 3px solid #fff; box-shadow: 0 0 0 1px #0a72d8; }
+.leaflet-container .leaflet-control-attribution { font-size: 11px; }
+
+/* List */
+.tools {
+  position: sticky; top: 0; z-index: 1; display: grid; gap: 10px;
+  padding: calc(12px + env(safe-area-inset-top)) 16px 8px; background: var(--paper); border-bottom: 1px solid var(--line);
+}
+input[type="search"] { width: 100%; min-height: 44px; padding: 0 12px; background: var(--raised); border: 1px solid var(--line); border-radius: 8px; }
+.segmented { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.segmented button { flex: 1; min-height: 40px; border: 0; background: var(--raised); }
+.segmented button + button { border-left: 1px solid var(--line); }
+.segmented button[aria-pressed="true"] { background: var(--wash); color: var(--ink); font-weight: 600; }
+.segmented button:focus-visible { outline-offset: -3px; }
+#rows { list-style: none; padding: 0; }
+#rows a {
+  display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; gap: 12px; align-items: center;
+  padding: 8px 16px; min-height: 60px; color: inherit; text-decoration: none; border-bottom: 1px solid var(--line);
+  content-visibility: auto; contain-intrinsic-height: 60px;
+}
+#rows a:focus-visible { outline-offset: -3px; }
+#rows .far { color: var(--quiet); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.empty { padding: 32px 16px; color: var(--quiet); }
+
+/* The stamp itself: an empty ring, or an ink impression */
+.stamp {
+  display: grid; place-items: center; align-content: center; aspect-ratio: 1; width: 100%; border-radius: 50%;
+  border: 1.5px dashed var(--line); color: var(--quiet); font: 600 1.125rem/1 var(--signs);
+}
+.stamp small { font-size: .8125rem; line-height: 1.1; }
+.stamp.done { border: 2.5px solid var(--ink); outline: 1px solid var(--ink); outline-offset: -6px; color: var(--ink); transform: rotate(var(--tilt, -8deg)); }
+
+/* Booklet */
+#heft { padding: calc(20px + env(safe-area-inset-top)) 16px 32px; }
+.figure { font: 600 1.375rem/1 var(--signs); }
+.figure strong { font-size: 3.5rem; color: var(--ink); }
+progress { appearance: none; display: block; width: 100%; height: 8px; margin-top: 10px; border: 0; border-radius: 4px; overflow: hidden; background: var(--line); }
+progress::-webkit-progress-bar { background: var(--line); }
+progress::-webkit-progress-value { background: var(--ink); }
+progress::-moz-progress-bar { background: var(--ink); }
+#heft h2 { font: 600 1.25rem/1.2 var(--signs); margin: 28px 0 10px; display: flex; justify-content: space-between; }
+.page { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 8px; }
+.page a { text-decoration: none; border-radius: 50%; }
+.backup { margin-top: 36px; border-top: 1px solid var(--line); }
+.backup p { max-width: 60ch; }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.actions button, .actions a {
+  min-height: 44px; padding: 10px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--raised);
+  color: inherit; text-decoration: none;
+}
+#heft footer { margin-top: 28px; display: grid; gap: 4px; }
+
+/* Detail sheet */
+#detail {
+  position: fixed; z-index: 10; left: 0; right: 0; bottom: var(--nav); max-height: 70%; overflow-y: auto;
+  padding: 16px; background: var(--raised); border-top: 1px solid var(--line); border-radius: 14px 14px 0 0;
+  box-shadow: 0 -6px 24px rgb(0 0 0 / .16);
+}
+#detail:focus { outline: none; }
+.head { display: grid; grid-template-columns: 84px minmax(0, 1fr) 44px; gap: 14px; align-items: center; }
+.head .stamp { font-size: 1.75rem; }
+.head h2 { font: 600 1.5rem/1.15 var(--signs); overflow-wrap: anywhere; }
+.close { align-self: start; width: 44px; height: 44px; border: 0; background: none; display: grid; place-items: center; }
+#detail .actions { margin: 16px 0 0; }
+#detail .primary { flex: 1 1 100%; min-height: 52px; background: var(--ink); border-color: var(--ink); color: var(--on-ink); font-weight: 600; font-size: 1.0625rem; }
+#detail .primary:disabled { opacity: .65; cursor: progress; }
+#detail .note { margin-top: 12px; }
+.message { margin-top: 12px; }
+.message.error { color: var(--error); }
+@keyframes press { from { transform: rotate(var(--tilt, -8deg)) scale(1.7); opacity: 0; } 60% { transform: rotate(var(--tilt, -8deg)) scale(.94); opacity: 1; } }
+.stamp.fresh { animation: press .35s ease-out; }
+@media (prefers-reduced-motion: reduce) { .stamp.fresh, .round[aria-busy="true"] svg { animation: none; } }
+
+/* Wide screens: list or booklet beside the map */
+@media (min-width: 860px) {
+  main > section { right: auto; width: 400px; border-right: 1px solid var(--line); }
+  #karte { visibility: visible; left: 400px; right: 0; width: auto; border: 0; }
+  body[data-view="karte"] #liste { visibility: visible; }
+  nav { width: 400px; border-right: 1px solid var(--line); }
+  nav a[href="#karte"] { display: none; }
+  body { grid-template-rows: minmax(0, 1fr) var(--nav); }
+  main { margin-bottom: calc(-1 * var(--nav)); }
+  #liste, #heft { bottom: var(--nav); }
+  nav { position: relative; }
+  #detail { left: 424px; right: auto; bottom: 24px; width: 400px; border: 1px solid var(--line); border-radius: 14px; }
+}

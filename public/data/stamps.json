@@ -1,0 +1,3504 @@
+{
+ "source": "OpenStreetMap contributors, ODbL 1.0",
+ "updated": "2026-12-24",
+ "stamps": [
+  {
+   "id": "t-1",
+   "name": "Schleifkotengrund",
+   "lat": 50.840971,
+   "lon": 10.381815,
+   "series": "touringen",
+   "number": 1
+  },
+  {
+   "id": "t-2",
+   "name": "Große Meilerstätte",
+   "lat": 50.867129,
+   "lon": 10.361367,
+   "series": "touringen",
+   "number": 2
+  },
+  {
+   "id": "t-3",
+   "name": "Bergwacht Auerhahn",
+   "lat": 50.874328,
+   "lon": 10.353413,
+   "series": "touringen",
+   "number": 3
+  },
+  {
+   "id": "t-4",
+   "name": "Bermerhütte",
+   "lat": 50.89467,
+   "lon": 10.355251,
+   "series": "touringen",
+   "number": 4
+  },
+  {
+   "id": "t-5",
+   "name": "Dichterhain Ruhla",
+   "lat": 50.89228,
+   "lon": 10.361427,
+   "series": "touringen",
+   "number": 5
+  },
+  {
+   "id": "t-6",
+   "name": "Ruhlaer Häuschen",
+   "lat": 50.880906,
+   "lon": 10.337998,
+   "series": "touringen",
+   "number": 6
+  },
+  {
+   "id": "t-7",
+   "name": "Landgrafenschlucht",
+   "lat": 50.948722,
+   "lon": 10.325257,
+   "series": "touringen",
+   "number": 7
+  },
+  {
+   "id": "t-8",
+   "name": "Drachenschlucht",
+   "lat": 50.941853,
+   "lon": 10.3126,
+   "series": "touringen",
+   "number": 8
+  },
+  {
+   "id": "t-9",
+   "name": "Lutherdenkmal bei Steinbach",
+   "lat": 50.850645,
+   "lon": 10.37741,
+   "series": "touringen",
+   "number": 9
+  },
+  {
+   "id": "t-10",
+   "name": "Gerberstein",
+   "lat": 50.859483,
+   "lon": 10.392217,
+   "series": "touringen",
+   "number": 10
+  },
+  {
+   "id": "t-11",
+   "name": "Chinesisches Teehäuschen",
+   "lat": 50.830339,
+   "lon": 10.347624,
+   "series": "touringen",
+   "number": 11
+  },
+  {
+   "id": "t-12",
+   "name": "Schutzhütte Wiedheide",
+   "lat": 50.898898,
+   "lon": 10.284197,
+   "series": "touringen",
+   "number": 12
+  },
+  {
+   "id": "t-13",
+   "name": "Abzweig Böttchers Häuschen",
+   "lat": 50.910709,
+   "lon": 10.243958,
+   "series": "touringen",
+   "number": 13
+  },
+  {
+   "id": "t-14",
+   "name": "Napoleon-Stein",
+   "lat": 50.951836,
+   "lon": 10.146679,
+   "series": "touringen",
+   "number": 14
+  },
+  {
+   "id": "t-15",
+   "name": "Schutzhütte Zollstock",
+   "lat": 50.907791,
+   "lon": 10.33367,
+   "series": "touringen",
+   "number": 15
+  },
+  {
+   "id": "t-16",
+   "name": "Wachstein",
+   "lat": 50.914389,
+   "lon": 10.338847,
+   "series": "touringen",
+   "number": 16
+  },
+  {
+   "id": "t-17",
+   "name": "Carl-Alexander-Turm",
+   "lat": 50.904921,
+   "lon": 10.356848,
+   "series": "touringen",
+   "number": 17
+  },
+  {
+   "id": "t-18",
+   "name": "Königshäuschen Ruhla",
+   "lat": 50.894794,
+   "lon": 10.403322,
+   "series": "touringen",
+   "number": 18
+  },
+  {
+   "id": "t-19",
+   "name": "Meisenstein",
+   "lat": 50.892932,
+   "lon": 10.431914,
+   "series": "touringen",
+   "number": 19
+  },
+  {
+   "id": "t-20",
+   "name": "Tempelchen Thal",
+   "lat": 50.911963,
+   "lon": 10.398468,
+   "series": "touringen",
+   "number": 20
+  },
+  {
+   "id": "t-21",
+   "name": "Wilde Sau",
+   "lat": 50.945592,
+   "lon": 10.291349,
+   "series": "touringen",
+   "number": 21
+  },
+  {
+   "id": "t-22",
+   "name": "Ruine Krayenburg",
+   "lat": 50.836734,
+   "lon": 10.12962,
+   "series": "touringen",
+   "number": 22
+  },
+  {
+   "id": "t-23",
+   "name": "Hexenlinde Klings",
+   "lat": 50.639975,
+   "lon": 10.091154,
+   "series": "touringen",
+   "number": 23,
+   "note": "Am Picknicktisch befestigt"
+  },
+  {
+   "id": "t-24",
+   "name": "Ruine Liebenstein",
+   "lat": 50.817671,
+   "lon": 10.361993,
+   "series": "touringen",
+   "number": 24
+  },
+  {
+   "id": "t-25",
+   "name": "Dankmarshäuser Rhöden",
+   "lat": 50.938657,
+   "lon": 10.018362,
+   "series": "touringen",
+   "number": 25
+  },
+  {
+   "id": "t-26",
+   "name": "Burgruine Brandenburg",
+   "lat": 50.993986,
+   "lon": 10.173362,
+   "series": "touringen",
+   "number": 26
+  },
+  {
+   "id": "t-27",
+   "name": "Heldrastein",
+   "lat": 51.110003,
+   "lon": 10.187745,
+   "series": "touringen",
+   "number": 27
+  },
+  {
+   "id": "t-28",
+   "name": "Eschenborn",
+   "lat": 51.069278,
+   "lon": 10.254874,
+   "series": "touringen",
+   "number": 28
+  },
+  {
+   "id": "t-29",
+   "name": "Burg Creuzburg",
+   "lat": 51.051244,
+   "lon": 10.244079,
+   "series": "touringen",
+   "number": 29
+  },
+  {
+   "id": "t-30",
+   "name": "Adolfsburg",
+   "lat": 51.142455,
+   "lon": 10.22732,
+   "series": "touringen",
+   "number": 30
+  },
+  {
+   "id": "t-31",
+   "name": "Feensteig Tor zum Hainich",
+   "lat": 51.098325,
+   "lon": 10.507079,
+   "series": "touringen",
+   "number": 31
+  },
+  {
+   "id": "t-32",
+   "name": "Feensteig Jungbrunnen",
+   "lat": 51.094546,
+   "lon": 10.510774,
+   "series": "touringen",
+   "number": 32
+  },
+  {
+   "id": "t-33",
+   "name": "Feensteig Spiegel",
+   "lat": 51.099329,
+   "lon": 10.50943,
+   "series": "touringen",
+   "number": 33
+  },
+  {
+   "id": "t-34",
+   "name": "Feenfenster",
+   "lat": 51.050911,
+   "lon": 10.402841,
+   "series": "touringen",
+   "number": 34
+  },
+  {
+   "id": "t-35",
+   "name": "Riesensage",
+   "lat": 51.052709,
+   "lon": 10.411174,
+   "series": "touringen",
+   "number": 35
+  },
+  {
+   "id": "t-36",
+   "name": "Waldorakel",
+   "lat": 51.051426,
+   "lon": 10.400167,
+   "series": "touringen",
+   "number": 36
+  },
+  {
+   "id": "t-37",
+   "name": "Kletterparcour Wildkatzenschleichpfad",
+   "lat": 51.029118,
+   "lon": 10.459586,
+   "series": "touringen",
+   "number": 37
+  },
+  {
+   "id": "t-38",
+   "name": "Balancierelement Wildkatzenschleichpfad",
+   "lat": 51.03007,
+   "lon": 10.454946,
+   "series": "touringen",
+   "number": 38
+  },
+  {
+   "id": "t-39",
+   "name": "Wiese Wildkatzenschleichpfad",
+   "lat": 51.031586,
+   "lon": 10.460998,
+   "series": "touringen",
+   "number": 39
+  },
+  {
+   "id": "t-40",
+   "name": "Erosionsgraben",
+   "lat": 51.102234,
+   "lon": 10.447429,
+   "series": "touringen",
+   "number": 40
+  },
+  {
+   "id": "t-41",
+   "name": "Umweltbildungsstation (UBIS)",
+   "lat": 51.108174,
+   "lon": 10.445947,
+   "series": "touringen",
+   "number": 41
+  },
+  {
+   "id": "t-42",
+   "name": "Hünenteich",
+   "lat": 51.110569,
+   "lon": 10.453725,
+   "series": "touringen",
+   "number": 42
+  },
+  {
+   "id": "t-43",
+   "name": "Kurpark Bad Tennstedt",
+   "lat": 51.155274,
+   "lon": 10.840514,
+   "series": "touringen",
+   "number": 43
+  },
+  {
+   "id": "t-44",
+   "name": "Erlebnis Draisine",
+   "lat": 51.213372,
+   "lon": 10.21453,
+   "series": "touringen",
+   "number": 44
+  },
+  {
+   "id": "t-45",
+   "name": "Geografischer Mittelpunkt & Opfermoor Vogtei",
+   "lat": 51.163395,
+   "lon": 10.447604,
+   "series": "touringen",
+   "number": 45
+  },
+  {
+   "id": "t-46",
+   "name": "Kloster Volkenroda",
+   "lat": 51.250893,
+   "lon": 10.568605,
+   "series": "touringen",
+   "number": 46
+  },
+  {
+   "id": "t-47",
+   "name": "Tourist-Information Gotha",
+   "lat": 50.949645,
+   "lon": 10.700792,
+   "series": "touringen",
+   "number": 47
+  },
+  {
+   "id": "t-48",
+   "name": "Naherholungsgebiet Schwanenteich",
+   "lat": 51.203007,
+   "lon": 10.431347,
+   "series": "touringen",
+   "number": 48
+  },
+  {
+   "id": "t-49",
+   "name": "Tourist-Information Bad Langensalza",
+   "lat": 51.107903,
+   "lon": 10.648629,
+   "series": "touringen",
+   "number": 49
+  },
+  {
+   "id": "t-50",
+   "name": "Hofladen Landfactur",
+   "lat": 51.179807,
+   "lon": 10.711394,
+   "series": "touringen",
+   "number": 50
+  },
+  {
+   "id": "t-51",
+   "name": "Kneippbecken am K2 Radweg",
+   "lat": 51.165197,
+   "lon": 10.758601,
+   "series": "touringen",
+   "number": 51
+  },
+  {
+   "id": "t-52",
+   "name": "Fliegerkuppe",
+   "lat": 50.776626,
+   "lon": 11.491146,
+   "series": "touringen",
+   "number": 52
+  },
+  {
+   "id": "t-53",
+   "name": "Jagdanlage Rieseneck",
+   "lat": 50.769089,
+   "lon": 11.578407,
+   "series": "touringen",
+   "number": 53
+  },
+  {
+   "id": "t-54",
+   "name": "Leuchtenburg",
+   "lat": 50.804737,
+   "lon": 11.611053,
+   "series": "touringen",
+   "number": 54
+  },
+  {
+   "id": "t-55",
+   "name": "Rupprasen",
+   "lat": 50.686473,
+   "lon": 10.628477,
+   "series": "touringen",
+   "number": 55
+  },
+  {
+   "id": "t-56",
+   "name": "Braukopfhütte",
+   "lat": 50.681906,
+   "lon": 10.635973,
+   "series": "touringen",
+   "number": 56
+  },
+  {
+   "id": "t-57",
+   "name": "Kalter Brunnen",
+   "lat": 50.693825,
+   "lon": 10.617041,
+   "series": "touringen",
+   "number": 57
+  },
+  {
+   "id": "t-58",
+   "name": "Jahnhütte",
+   "lat": 50.73378,
+   "lon": 10.57155,
+   "series": "touringen",
+   "number": 58
+  },
+  {
+   "id": "t-59",
+   "name": "DRK Hütte Neuhöfer Wiese",
+   "lat": 50.733494,
+   "lon": 10.581798,
+   "series": "touringen",
+   "number": 59
+  },
+  {
+   "id": "t-60",
+   "name": "Hütte an der Silberwiese",
+   "lat": 50.727671,
+   "lon": 10.571727,
+   "series": "touringen",
+   "number": 60
+  },
+  {
+   "id": "t-61",
+   "name": "Naturdenkmal Hoher Stein",
+   "lat": 50.696752,
+   "lon": 10.644655,
+   "series": "touringen",
+   "number": 61
+  },
+  {
+   "id": "t-62",
+   "name": "Aussichtspunkt Hohe Möst",
+   "lat": 50.712313,
+   "lon": 10.635739,
+   "series": "touringen",
+   "number": 62
+  },
+  {
+   "id": "t-63",
+   "name": "Rastplatz Finsterbach",
+   "lat": 50.698359,
+   "lon": 10.634495,
+   "series": "touringen",
+   "number": 63
+  },
+  {
+   "id": "t-64",
+   "name": "Großer Eisenberg",
+   "lat": 50.617341,
+   "lon": 10.788903,
+   "series": "touringen",
+   "number": 64
+  },
+  {
+   "id": "t-65",
+   "name": "Großer Finsterberg",
+   "lat": 50.636721,
+   "lon": 10.800335,
+   "series": "touringen",
+   "number": 65
+  },
+  {
+   "id": "t-66",
+   "name": "Fichtenkopf",
+   "lat": 50.649718,
+   "lon": 10.770789,
+   "series": "touringen",
+   "number": 66
+  },
+  {
+   "id": "t-67",
+   "name": "Sachsenstein",
+   "lat": 50.652197,
+   "lon": 10.79212,
+   "series": "touringen",
+   "number": 67
+  },
+  {
+   "id": "t-68",
+   "name": "Schneekopf",
+   "lat": 50.666107,
+   "lon": 10.764029,
+   "series": "touringen",
+   "number": 68
+  },
+  {
+   "id": "t-69",
+   "name": "Großer Beerberg",
+   "lat": 50.656624,
+   "lon": 10.743378,
+   "series": "touringen",
+   "number": 69
+  },
+  {
+   "id": "t-70",
+   "name": "Friedrich-Gangzug",
+   "lat": 50.614542,
+   "lon": 10.688304,
+   "series": "touringen",
+   "number": 70
+  },
+  {
+   "id": "t-71",
+   "name": "Grube \"Roter Ochse\"",
+   "lat": 50.619514,
+   "lon": 10.675906,
+   "series": "touringen",
+   "number": 71
+  },
+  {
+   "id": "t-72",
+   "name": "Stollen und Lichtlöcher",
+   "lat": 50.621806,
+   "lon": 10.667066,
+   "series": "touringen",
+   "number": 72
+  },
+  {
+   "id": "t-73",
+   "name": "Maienwand",
+   "lat": 51.355157,
+   "lon": 10.111446,
+   "series": "touringen",
+   "number": 73
+  },
+  {
+   "id": "t-74",
+   "name": "Naturparkzentrum Fürstenhagen",
+   "lat": 51.312429,
+   "lon": 10.098889,
+   "series": "touringen",
+   "number": 74
+  },
+  {
+   "id": "t-75",
+   "name": "Dieteröder Klippen",
+   "lat": 51.299758,
+   "lon": 10.111608,
+   "series": "touringen",
+   "number": 75
+  },
+  {
+   "id": "t-76",
+   "name": "Bernterode",
+   "lat": 51.304855,
+   "lon": 10.154104,
+   "series": "touringen",
+   "number": 76
+  },
+  {
+   "id": "t-77",
+   "name": "Martinfeld Wagental",
+   "lat": 51.284173,
+   "lon": 10.203371,
+   "series": "touringen",
+   "number": 77
+  },
+  {
+   "id": "t-78",
+   "name": "Klüschen Hagis",
+   "lat": 51.291166,
+   "lon": 10.217661,
+   "series": "touringen",
+   "number": 78
+  },
+  {
+   "id": "t-79",
+   "name": "Küllstedter Grund",
+   "lat": 51.275414,
+   "lon": 10.253107,
+   "series": "touringen",
+   "number": 79
+  },
+  {
+   "id": "t-80",
+   "name": "Neunbörner",
+   "lat": 51.259214,
+   "lon": 10.247738,
+   "series": "touringen",
+   "number": 80
+  },
+  {
+   "id": "t-81",
+   "name": "Großbartloff Wasserfall",
+   "lat": 51.24977,
+   "lon": 10.223972,
+   "series": "touringen",
+   "number": 81
+  },
+  {
+   "id": "t-82",
+   "name": "Heuberghütte",
+   "lat": 51.253908,
+   "lon": 10.176104,
+   "series": "touringen",
+   "number": 82
+  },
+  {
+   "id": "t-83",
+   "name": "Heuberghütte",
+   "lat": 51.217878,
+   "lon": 10.158217,
+   "series": "touringen",
+   "number": 83
+  },
+  {
+   "id": "t-84",
+   "name": "Lengenfeld Florianspavillon",
+   "lat": 51.214702,
+   "lon": 10.237311,
+   "series": "touringen",
+   "number": 84
+  },
+  {
+   "id": "t-85",
+   "name": "Kloster Zella",
+   "lat": 51.21874,
+   "lon": 10.275202,
+   "series": "touringen",
+   "number": 85
+  },
+  {
+   "id": "t-86",
+   "name": "Faulunger Schranne",
+   "lat": 51.203048,
+   "lon": 10.253476,
+   "series": "touringen",
+   "number": 86
+  },
+  {
+   "id": "t-87",
+   "name": "Grenzturm Katharinenberg",
+   "lat": 51.175813,
+   "lon": 10.234802,
+   "series": "touringen",
+   "number": 87
+  },
+  {
+   "id": "t-88",
+   "name": "Lindenhecke",
+   "lat": 51.15045,
+   "lon": 10.269731,
+   "series": "touringen",
+   "number": 88
+  },
+  {
+   "id": "t-89",
+   "name": "Burg Normannstein",
+   "lat": 51.140796,
+   "lon": 10.2373,
+   "series": "touringen",
+   "number": 89
+  },
+  {
+   "id": "t-90",
+   "name": "Wisch",
+   "lat": 51.059111,
+   "lon": 10.244861,
+   "series": "touringen",
+   "number": 90
+  },
+  {
+   "id": "t-91",
+   "name": "Gottesackerkirche",
+   "lat": 51.053323,
+   "lon": 10.244073,
+   "series": "touringen",
+   "number": 91
+  },
+  {
+   "id": "t-92",
+   "name": "Martinfelder Fenster",
+   "lat": 51.281229,
+   "lon": 10.191916,
+   "series": "touringen",
+   "number": 92
+  },
+  {
+   "id": "t-93",
+   "name": "Steinbruch Rüstungen",
+   "lat": 51.288069,
+   "lon": 10.118893,
+   "series": "touringen",
+   "number": 93
+  },
+  {
+   "id": "t-94",
+   "name": "Dieteröder Dorfblick",
+   "lat": 51.299591,
+   "lon": 10.102736,
+   "series": "touringen",
+   "number": 94
+  },
+  {
+   "id": "t-95",
+   "name": "Oechsenberghütte",
+   "lat": 50.800978,
+   "lon": 10.026385,
+   "series": "touringen",
+   "number": 95
+  },
+  {
+   "id": "t-96",
+   "name": "Kleines Steinmeer",
+   "lat": 50.804092,
+   "lon": 10.03165,
+   "series": "touringen",
+   "number": 96
+  },
+  {
+   "id": "t-97",
+   "name": "Säulenbruch Dietrichsberg",
+   "lat": 50.777044,
+   "lon": 10.038146,
+   "series": "touringen",
+   "number": 97
+  },
+  {
+   "id": "t-98",
+   "name": "Pfeilerbasilika",
+   "lat": 51.422105,
+   "lon": 10.667363,
+   "series": "touringen",
+   "number": 98
+  },
+  {
+   "id": "t-99",
+   "name": "Burg Lohra",
+   "lat": 51.413299,
+   "lon": 10.63291,
+   "series": "touringen",
+   "number": 99
+  },
+  {
+   "id": "t-100",
+   "name": "Teichtal Hainrode",
+   "lat": 51.405574,
+   "lon": 10.686706,
+   "series": "touringen",
+   "number": 100
+  },
+  {
+   "id": "t-101",
+   "name": "Markt Sondershausen",
+   "lat": 51.371249,
+   "lon": 10.87206,
+   "series": "touringen",
+   "number": 101
+  },
+  {
+   "id": "t-102",
+   "name": "An der Hardt",
+   "lat": 51.389523,
+   "lon": 10.878765,
+   "series": "touringen",
+   "number": 102
+  },
+  {
+   "id": "t-103",
+   "name": "Schloss Auleben",
+   "lat": 51.424295,
+   "lon": 10.928764,
+   "series": "touringen",
+   "number": 103
+  },
+  {
+   "id": "t-104",
+   "name": "Wöbelsburg",
+   "lat": 51.408748,
+   "lon": 10.703393,
+   "series": "touringen",
+   "number": 104
+  },
+  {
+   "id": "t-105",
+   "name": "Burg Straußberg",
+   "lat": 51.38725,
+   "lon": 10.74663,
+   "series": "touringen",
+   "number": 105
+  },
+  {
+   "id": "t-106",
+   "name": "Frauenberg Sondershausen",
+   "lat": 51.377042,
+   "lon": 10.833006,
+   "series": "touringen",
+   "number": 106
+  },
+  {
+   "id": "t-107",
+   "name": "Fachwerkturm Possen",
+   "lat": 51.338887,
+   "lon": 10.858193,
+   "series": "touringen",
+   "number": 107
+  },
+  {
+   "id": "t-108",
+   "name": "Rondell im Possenwald",
+   "lat": 51.359096,
+   "lon": 10.863532,
+   "series": "touringen",
+   "number": 108
+  },
+  {
+   "id": "t-109",
+   "name": "Spatenbergturm",
+   "lat": 51.357492,
+   "lon": 10.869871,
+   "series": "touringen",
+   "number": 109
+  },
+  {
+   "id": "t-110",
+   "name": "Flehmüllers Eiche",
+   "lat": 51.533931,
+   "lon": 10.780485,
+   "series": "touringen",
+   "number": 110
+  },
+  {
+   "id": "t-111",
+   "name": "Komödienplatz",
+   "lat": 51.539888,
+   "lon": 10.743837,
+   "series": "touringen",
+   "number": 111
+  },
+  {
+   "id": "t-112",
+   "name": "Steinsee",
+   "lat": 51.539436,
+   "lon": 10.663884,
+   "series": "touringen",
+   "number": 112
+  },
+  {
+   "id": "t-113",
+   "name": "Stein 100",
+   "lat": 51.522453,
+   "lon": 10.897229,
+   "series": "touringen",
+   "number": 113
+  },
+  {
+   "id": "t-114",
+   "name": "Lutherbank Leimbach",
+   "lat": 51.509197,
+   "lon": 10.844948,
+   "series": "touringen",
+   "number": 114
+  },
+  {
+   "id": "t-115",
+   "name": "Schloss Heringen",
+   "lat": 51.44809,
+   "lon": 10.877067,
+   "series": "touringen",
+   "number": 115
+  },
+  {
+   "id": "t-116",
+   "name": "Ochsenberg",
+   "lat": 51.422878,
+   "lon": 10.867698,
+   "series": "touringen",
+   "number": 116
+  },
+  {
+   "id": "t-117",
+   "name": "Schwiechenberg Hamma",
+   "lat": 51.425914,
+   "lon": 10.900733,
+   "series": "touringen",
+   "number": 117
+  },
+  {
+   "id": "t-118",
+   "name": "Am Langen Tal",
+   "lat": 51.30444,
+   "lon": 11.255335,
+   "series": "touringen",
+   "number": 118
+  },
+  {
+   "id": "t-119",
+   "name": "Unstrutblick",
+   "lat": 51.311338,
+   "lon": 11.287714,
+   "series": "touringen",
+   "number": 119
+  },
+  {
+   "id": "t-120",
+   "name": "Am Kammweg",
+   "lat": 51.289077,
+   "lon": 11.300005,
+   "series": "touringen",
+   "number": 120
+  },
+  {
+   "id": "t-121",
+   "name": "Rastplatz zwischen Kleinroda und Langenroda",
+   "lat": 51.285185,
+   "lon": 11.350485,
+   "series": "touringen",
+   "number": 121
+  },
+  {
+   "id": "t-122",
+   "name": "Waldkapelle",
+   "lat": 51.228718,
+   "lon": 11.352064,
+   "series": "touringen",
+   "number": 122
+  },
+  {
+   "id": "t-123",
+   "name": "Am Wiegental Wildnisweg",
+   "lat": 51.279317,
+   "lon": 11.291011,
+   "series": "touringen",
+   "number": 123
+  },
+  {
+   "id": "t-124",
+   "name": "Knüppelbrücke",
+   "lat": 50.673287,
+   "lon": 11.985671,
+   "series": "touringen",
+   "number": 124
+  },
+  {
+   "id": "t-125",
+   "name": "Karpfenwiese",
+   "lat": 50.700928,
+   "lon": 11.992578,
+   "series": "touringen",
+   "number": 125
+  },
+  {
+   "id": "t-126",
+   "name": "Himmelsleiter",
+   "lat": 50.691637,
+   "lon": 11.987738,
+   "series": "touringen",
+   "number": 126
+  },
+  {
+   "id": "t-127",
+   "name": "Sorbitzmühlenhütte",
+   "lat": 50.647791,
+   "lon": 11.919105,
+   "series": "touringen",
+   "number": 127
+  },
+  {
+   "id": "t-128",
+   "name": "Kneipphütte im Gründel",
+   "lat": 50.650006,
+   "lon": 11.933953,
+   "series": "touringen",
+   "number": 128
+  },
+  {
+   "id": "t-129",
+   "name": "Wassersportschule",
+   "lat": 50.665285,
+   "lon": 11.978111,
+   "series": "touringen",
+   "number": 129
+  },
+  {
+   "id": "t-130",
+   "name": "Tourist-Information Eisenach",
+   "lat": 50.975017,
+   "lon": 10.320056,
+   "series": "touringen",
+   "number": 130
+  },
+  {
+   "id": "t-131",
+   "name": "Mosbacher Linde",
+   "lat": 50.955559,
+   "lon": 10.34212,
+   "series": "touringen",
+   "number": 131
+  },
+  {
+   "id": "t-132",
+   "name": "Großer Drachenstein",
+   "lat": 50.943139,
+   "lon": 10.332077,
+   "series": "touringen",
+   "number": 132
+  },
+  {
+   "id": "t-133",
+   "name": "Naturparkstation",
+   "lat": 51.368576,
+   "lon": 11.086953,
+   "series": "touringen",
+   "number": 133
+  },
+  {
+   "id": "t-134",
+   "name": "Kattenburg",
+   "lat": 51.373512,
+   "lon": 11.072708,
+   "series": "touringen",
+   "number": 134
+  },
+  {
+   "id": "t-135",
+   "name": "Barbarossahöhle",
+   "lat": 51.375509,
+   "lon": 11.036464,
+   "series": "touringen",
+   "number": 135
+  },
+  {
+   "id": "t-136",
+   "name": "Blick zur Pfanne",
+   "lat": 51.382975,
+   "lon": 11.031576,
+   "series": "touringen",
+   "number": 136
+  },
+  {
+   "id": "t-137",
+   "name": "Blick auf Steinthaleben",
+   "lat": 51.401508,
+   "lon": 11.035349,
+   "series": "touringen",
+   "number": 137
+  },
+  {
+   "id": "t-138",
+   "name": "Walderlebnispfad",
+   "lat": 51.419824,
+   "lon": 11.079257,
+   "series": "touringen",
+   "number": 138
+  },
+  {
+   "id": "t-139",
+   "name": "Kyffhäuserdenkmal",
+   "lat": 51.412703,
+   "lon": 11.111348,
+   "series": "touringen",
+   "number": 139
+  },
+  {
+   "id": "t-140",
+   "name": "Possens Teiche",
+   "lat": 51.413636,
+   "lon": 11.125813,
+   "series": "touringen",
+   "number": 140
+  },
+  {
+   "id": "t-141",
+   "name": "Gietenkopf",
+   "lat": 51.40553,
+   "lon": 11.117629,
+   "series": "touringen",
+   "number": 141
+  },
+  {
+   "id": "t-142",
+   "name": "Tilledaer Tor",
+   "lat": 51.374665,
+   "lon": 11.103994,
+   "series": "touringen",
+   "number": 142
+  },
+  {
+   "id": "t-143",
+   "name": "Schwalbenstein",
+   "lat": 50.687565,
+   "lon": 10.873304,
+   "series": "touringen",
+   "number": 143
+  },
+  {
+   "id": "t-144",
+   "name": "Goethehäuschen",
+   "lat": 50.666505,
+   "lon": 10.879372,
+   "series": "touringen",
+   "number": 144
+  },
+  {
+   "id": "t-145",
+   "name": "Finsteres Loch",
+   "lat": 50.633347,
+   "lon": 10.885352,
+   "series": "touringen",
+   "number": 145
+  },
+  {
+   "id": "t-146",
+   "name": "Aschenbergstein",
+   "lat": 50.855547,
+   "lon": 10.503346,
+   "series": "touringen",
+   "number": 146
+  },
+  {
+   "id": "t-147",
+   "name": "Hirschstein",
+   "lat": 50.850297,
+   "lon": 10.504087,
+   "series": "touringen",
+   "number": 147
+  },
+  {
+   "id": "t-148",
+   "name": "Tempelchen",
+   "lat": 50.856415,
+   "lon": 10.500047,
+   "series": "touringen",
+   "number": 148
+  },
+  {
+   "id": "t-149",
+   "name": "Zimmerberg Hütte",
+   "lat": 50.868793,
+   "lon": 10.514801,
+   "series": "touringen",
+   "number": 149
+  },
+  {
+   "id": "t-150",
+   "name": "Naturpark-Tor Rennsteig",
+   "lat": 50.477798,
+   "lon": 11.02069,
+   "series": "touringen",
+   "number": 150
+  },
+  {
+   "id": "t-151",
+   "name": "Dreistromstein",
+   "lat": 50.474132,
+   "lon": 11.03952,
+   "series": "touringen",
+   "number": 151
+  },
+  {
+   "id": "t-152",
+   "name": "Werraquelle",
+   "lat": 50.465997,
+   "lon": 11.038443,
+   "series": "touringen",
+   "number": 152
+  },
+  {
+   "id": "t-153",
+   "name": "Blessberg",
+   "lat": 50.445599,
+   "lon": 11.004243,
+   "series": "touringen",
+   "number": 153
+  },
+  {
+   "id": "t-154",
+   "name": "Saargrund",
+   "lat": 50.458282,
+   "lon": 10.992913,
+   "series": "touringen",
+   "number": 154
+  },
+  {
+   "id": "t-155",
+   "name": "Tourist-Information Schalkau",
+   "lat": 50.399351,
+   "lon": 11.002402,
+   "series": "touringen",
+   "number": 155
+  },
+  {
+   "id": "t-156",
+   "name": "Korbvase Almerswind",
+   "lat": 50.37007,
+   "lon": 11.009279,
+   "series": "touringen",
+   "number": 156
+  },
+  {
+   "id": "t-157",
+   "name": "Goldmuseum",
+   "lat": 50.426968,
+   "lon": 11.039741,
+   "series": "touringen",
+   "number": 157
+  },
+  {
+   "id": "t-158",
+   "name": "Limbacher Kreuz",
+   "lat": 50.476464,
+   "lon": 11.070982,
+   "series": "touringen",
+   "number": 158
+  },
+  {
+   "id": "t-159",
+   "name": "Haus der Natur",
+   "lat": 50.515597,
+   "lon": 11.002112,
+   "series": "touringen",
+   "number": 159
+  },
+  {
+   "id": "t-160",
+   "name": "Naturpark-Tor Thüringer Wald",
+   "lat": 50.437444,
+   "lon": 11.140336,
+   "series": "touringen",
+   "number": 160
+  },
+  {
+   "id": "t-161",
+   "name": "Fellberggipfel",
+   "lat": 50.435195,
+   "lon": 11.126296,
+   "series": "touringen",
+   "number": 161
+  },
+  {
+   "id": "t-162",
+   "name": "Fellbergbaude",
+   "lat": 50.429457,
+   "lon": 11.121263,
+   "series": "touringen",
+   "number": 162
+  },
+  {
+   "id": "t-163",
+   "name": "Waldfrieden",
+   "lat": 50.426704,
+   "lon": 11.135818,
+   "series": "touringen",
+   "number": 163
+  },
+  {
+   "id": "t-164",
+   "name": "Steinbächlein",
+   "lat": 50.429314,
+   "lon": 11.143023,
+   "series": "touringen",
+   "number": 164
+  },
+  {
+   "id": "t-165",
+   "name": "Besucherzentrum Fernwasser Naturpark",
+   "lat": 50.601828,
+   "lon": 11.170966,
+   "series": "touringen",
+   "number": 165
+  },
+  {
+   "id": "t-166",
+   "name": "Quelitzfelsen",
+   "lat": 50.603883,
+   "lon": 11.178697,
+   "series": "touringen",
+   "number": 166
+  },
+  {
+   "id": "t-167",
+   "name": "Heidehäuschen",
+   "lat": 50.59361,
+   "lon": 11.195488,
+   "series": "touringen",
+   "number": 167
+  },
+  {
+   "id": "t-168",
+   "name": "Meurasteine",
+   "lat": 50.572803,
+   "lon": 11.202251,
+   "series": "touringen",
+   "number": 168
+  },
+  {
+   "id": "t-169",
+   "name": "Schneiderfelsen",
+   "lat": 50.583492,
+   "lon": 11.18902,
+   "series": "touringen",
+   "number": 169
+  },
+  {
+   "id": "t-170",
+   "name": "Naturpark-Tor Langer Berg",
+   "lat": 50.631842,
+   "lon": 11.041594,
+   "series": "touringen",
+   "number": 170
+  },
+  {
+   "id": "t-171",
+   "name": "Fürst Günther Denkmal",
+   "lat": 50.618807,
+   "lon": 11.019855,
+   "series": "touringen",
+   "number": 171
+  },
+  {
+   "id": "t-172",
+   "name": "Kreativmuseum",
+   "lat": 50.585201,
+   "lon": 11.014687,
+   "series": "touringen",
+   "number": 172
+  },
+  {
+   "id": "t-173",
+   "name": "Tränke Friedersdorf",
+   "lat": 50.605348,
+   "lon": 11.036973,
+   "series": "touringen",
+   "number": 173
+  },
+  {
+   "id": "t-174",
+   "name": "Trompetenhäuschen",
+   "lat": 50.629698,
+   "lon": 11.06613,
+   "series": "touringen",
+   "number": 174
+  },
+  {
+   "id": "t-175",
+   "name": "Burg Posterstein",
+   "lat": 50.862502,
+   "lon": 12.253182,
+   "series": "touringen",
+   "number": 175
+  },
+  {
+   "id": "t-176",
+   "name": "Rastplatz bei Schloßig",
+   "lat": 50.88891,
+   "lon": 12.324956,
+   "series": "touringen",
+   "number": 176
+  },
+  {
+   "id": "t-177",
+   "name": "Tatami-Freizeitbad",
+   "lat": 50.891788,
+   "lon": 12.333483,
+   "series": "touringen",
+   "number": 177
+  },
+  {
+   "id": "t-178",
+   "name": "Maiglöckchenbank am alten Bahnwartehaus",
+   "lat": 50.868239,
+   "lon": 12.256987,
+   "series": "touringen",
+   "number": 178
+  },
+  {
+   "id": "t-179",
+   "name": "Picknickplatz an der Mönchsbrücke",
+   "lat": 50.869763,
+   "lon": 12.266138,
+   "series": "touringen",
+   "number": 179
+  },
+  {
+   "id": "t-180",
+   "name": "Forsthaus Sattelbach",
+   "lat": 50.687356,
+   "lon": 10.738843,
+   "series": "touringen",
+   "number": 180
+  },
+  {
+   "id": "t-181",
+   "name": "Tunnelquerung",
+   "lat": 50.689544,
+   "lon": 10.725166,
+   "series": "touringen",
+   "number": 181
+  },
+  {
+   "id": "t-182",
+   "name": "Rondell",
+   "lat": 50.693872,
+   "lon": 10.720399,
+   "series": "touringen",
+   "number": 182
+  },
+  {
+   "id": "t-183",
+   "name": "Wadebergblick",
+   "lat": 50.714716,
+   "lon": 10.720816,
+   "series": "touringen",
+   "number": 183
+  },
+  {
+   "id": "t-184",
+   "name": "Waldlehrpfad Schlossberg",
+   "lat": 50.712043,
+   "lon": 10.726631,
+   "series": "touringen",
+   "number": 184
+  },
+  {
+   "id": "t-185",
+   "name": "Waldkindergarten",
+   "lat": 50.705403,
+   "lon": 10.734203,
+   "series": "touringen",
+   "number": 185
+  },
+  {
+   "id": "t-186",
+   "name": "Großvaterstuhl",
+   "lat": 50.700815,
+   "lon": 10.733832,
+   "series": "touringen",
+   "number": 186
+  },
+  {
+   "id": "t-187",
+   "name": "Alte Golfwiese",
+   "lat": 50.70004,
+   "lon": 10.724883,
+   "series": "touringen",
+   "number": 187
+  },
+  {
+   "id": "t-188",
+   "name": "Sportplatz Harzwald",
+   "lat": 50.702483,
+   "lon": 10.722923,
+   "series": "touringen",
+   "number": 188
+  },
+  {
+   "id": "t-189",
+   "name": "Stein 16",
+   "lat": 50.699369,
+   "lon": 10.710704,
+   "series": "touringen",
+   "number": 189
+  },
+  {
+   "id": "t-190",
+   "name": "Moorlehrpfad",
+   "lat": 50.694833,
+   "lon": 10.699002,
+   "series": "touringen",
+   "number": 190
+  },
+  {
+   "id": "t-191",
+   "name": "Bergbaude Veilchenbrunnen",
+   "lat": 50.688182,
+   "lon": 10.688484,
+   "series": "touringen",
+   "number": 191
+  },
+  {
+   "id": "t-192",
+   "name": "Schutzhütte 15",
+   "lat": 50.691719,
+   "lon": 10.708859,
+   "series": "touringen",
+   "number": 192
+  },
+  {
+   "id": "t-193",
+   "name": "Forstarbeiterdenkmal",
+   "lat": 50.695126,
+   "lon": 10.719232,
+   "series": "touringen",
+   "number": 193
+  },
+  {
+   "id": "t-194",
+   "name": "Lobdeburg",
+   "lat": 50.899826,
+   "lon": 11.628913,
+   "series": "touringen",
+   "number": 194
+  },
+  {
+   "id": "t-195",
+   "name": "Ottonen",
+   "lat": 50.919436,
+   "lon": 11.629127,
+   "series": "touringen",
+   "number": 195
+  },
+  {
+   "id": "t-196",
+   "name": "Saurier",
+   "lat": 50.939001,
+   "lon": 11.624405,
+   "series": "touringen",
+   "number": 196
+  },
+  {
+   "id": "t-197",
+   "name": "Wein",
+   "lat": 50.959393,
+   "lon": 11.649474,
+   "series": "touringen",
+   "number": 197
+  },
+  {
+   "id": "t-198",
+   "name": "Planeten",
+   "lat": 50.986114,
+   "lon": 11.679034,
+   "series": "touringen",
+   "number": 198
+  },
+  {
+   "id": "t-199",
+   "name": "Schlösser",
+   "lat": 50.993809,
+   "lon": 11.660164,
+   "series": "touringen",
+   "number": 199
+  },
+  {
+   "id": "t-200",
+   "name": "Napoleon",
+   "lat": 50.948868,
+   "lon": 11.575105,
+   "series": "touringen",
+   "number": 200
+  },
+  {
+   "id": "t-201",
+   "name": "Schlauer Ux",
+   "lat": 50.923243,
+   "lon": 11.555641,
+   "series": "touringen",
+   "number": 201
+  },
+  {
+   "id": "t-202",
+   "name": "Orchideen",
+   "lat": 50.885059,
+   "lon": 11.567608,
+   "series": "touringen",
+   "number": 202
+  },
+  {
+   "id": "t-203",
+   "name": "Thüringer Weintor",
+   "lat": 51.096166,
+   "lon": 11.630992,
+   "series": "touringen",
+   "number": 203
+  },
+  {
+   "id": "t-204",
+   "name": "Weinberg Bad Sulza",
+   "lat": 51.09879,
+   "lon": 11.631438,
+   "series": "touringen",
+   "number": 204
+  },
+  {
+   "id": "t-205",
+   "name": "Bad Sulzaer Sonnenberg",
+   "lat": 51.105724,
+   "lon": 11.63886,
+   "series": "touringen",
+   "number": 205
+  },
+  {
+   "id": "t-206",
+   "name": "Sonnenkuppe",
+   "lat": 51.101401,
+   "lon": 11.628961,
+   "series": "touringen",
+   "number": 206
+  },
+  {
+   "id": "t-207",
+   "name": "Kneipp-Anlage Tourist-Information",
+   "lat": 50.898636,
+   "lon": 11.288531,
+   "series": "touringen",
+   "number": 207
+  },
+  {
+   "id": "t-208",
+   "name": "Kneipp-Anlage Dammbachsgrund",
+   "lat": 50.879622,
+   "lon": 11.284584,
+   "series": "touringen",
+   "number": 208
+  },
+  {
+   "id": "t-209",
+   "name": "Kneipp-Anlage Gottesbrünnlein",
+   "lat": 50.890751,
+   "lon": 11.3017,
+   "series": "touringen",
+   "number": 209
+  },
+  {
+   "id": "t-210",
+   "name": "Eingangsportal Rundwanderweg \"Zunft & Kloß\"",
+   "lat": 50.668363,
+   "lon": 10.684149,
+   "series": "touringen",
+   "number": 210
+  },
+  {
+   "id": "t-211",
+   "name": "Dammwiese",
+   "lat": 50.679889,
+   "lon": 10.679708,
+   "series": "touringen",
+   "number": 211
+  },
+  {
+   "id": "t-212",
+   "name": "Sterngrund",
+   "lat": 50.682272,
+   "lon": 10.687902,
+   "series": "touringen",
+   "number": 212
+  },
+  {
+   "id": "t-213",
+   "name": "Technisches Museum \"Gesenkschmiede\"",
+   "lat": 50.673799,
+   "lon": 10.686577,
+   "series": "touringen",
+   "number": 213
+  },
+  {
+   "id": "t-214",
+   "name": "Waldmühle",
+   "lat": 50.671165,
+   "lon": 10.685803,
+   "series": "touringen",
+   "number": 214
+  },
+  {
+   "id": "t-215",
+   "name": "NaturErlebnisGarten Fuchsfarm",
+   "lat": 50.942848,
+   "lon": 11.009016,
+   "series": "touringen",
+   "number": 215
+  },
+  {
+   "id": "t-216",
+   "name": "Domblick",
+   "lat": 50.957532,
+   "lon": 11.010288,
+   "series": "touringen",
+   "number": 216
+  },
+  {
+   "id": "t-217",
+   "name": "Waldspielplatz im Steiger",
+   "lat": 50.956766,
+   "lon": 11.014341,
+   "series": "touringen",
+   "number": 217
+  },
+  {
+   "id": "t-218",
+   "name": "Grundmühle",
+   "lat": 51.010742,
+   "lon": 10.911062,
+   "series": "touringen",
+   "number": 218
+  },
+  {
+   "id": "t-219",
+   "name": "An den Tastboxen",
+   "lat": 51.25295,
+   "lon": 11.372782,
+   "series": "touringen",
+   "number": 219
+  },
+  {
+   "id": "t-220",
+   "name": "Tafelrunde",
+   "lat": 51.249753,
+   "lon": 11.371953,
+   "series": "touringen",
+   "number": 220
+  },
+  {
+   "id": "t-221",
+   "name": "Pavillon Garnbach",
+   "lat": 51.258648,
+   "lon": 11.388083,
+   "series": "touringen",
+   "number": 221
+  },
+  {
+   "id": "t-222",
+   "name": "Mooshäuschen",
+   "lat": 50.624079,
+   "lon": 11.540193,
+   "series": "touringen",
+   "number": 222
+  },
+  {
+   "id": "t-223",
+   "name": "Bockfelsen",
+   "lat": 50.611292,
+   "lon": 11.568295,
+   "series": "touringen",
+   "number": 223
+  },
+  {
+   "id": "t-224",
+   "name": "Hemmkoppentunnel",
+   "lat": 50.598838,
+   "lon": 11.647864,
+   "series": "touringen",
+   "number": 224
+  },
+  {
+   "id": "t-225",
+   "name": "Hoheleite",
+   "lat": 50.59372,
+   "lon": 11.5938,
+   "series": "touringen",
+   "number": 225
+  },
+  {
+   "id": "t-226",
+   "name": "Hermannsfelsen",
+   "lat": 50.607205,
+   "lon": 11.548227,
+   "series": "touringen",
+   "number": 226
+  },
+  {
+   "id": "t-227",
+   "name": "Elternbank",
+   "lat": 50.599107,
+   "lon": 11.477116,
+   "series": "touringen",
+   "number": 227
+  },
+  {
+   "id": "t-228",
+   "name": "Aussichtspunkt Herpf",
+   "lat": 50.572709,
+   "lon": 10.34043,
+   "series": "touringen",
+   "number": 228
+  },
+  {
+   "id": "t-229",
+   "name": "Schutzhütte Hoher Berg",
+   "lat": 50.58216,
+   "lon": 10.312384,
+   "series": "touringen",
+   "number": 229
+  },
+  {
+   "id": "t-230",
+   "name": "Skilift Träbes",
+   "lat": 50.586412,
+   "lon": 10.278472,
+   "series": "touringen",
+   "number": 230
+  },
+  {
+   "id": "t-231",
+   "name": "Rastplatz an der Diesburg",
+   "lat": 50.593468,
+   "lon": 10.21188,
+   "series": "touringen",
+   "number": 231
+  },
+  {
+   "id": "t-232",
+   "name": "Schutzhütte am Lindchen",
+   "lat": 50.598855,
+   "lon": 10.171186,
+   "series": "touringen",
+   "number": 232
+  },
+  {
+   "id": "t-233",
+   "name": "Hutebuchen am Hemschenberg",
+   "lat": 50.596975,
+   "lon": 10.131502,
+   "series": "touringen",
+   "number": 233
+  },
+  {
+   "id": "t-234",
+   "name": "Rastplatz und Aussichtspunkt Buchenkopf",
+   "lat": 50.49332,
+   "lon": 10.318376,
+   "series": "touringen",
+   "number": 234
+  },
+  {
+   "id": "t-235",
+   "name": "Historischer Grenzstein",
+   "lat": 50.484282,
+   "lon": 10.33627,
+   "series": "touringen",
+   "number": 235
+  },
+  {
+   "id": "t-236",
+   "name": "Rastplatz Steinkopf",
+   "lat": 50.540583,
+   "lon": 10.210851,
+   "series": "touringen",
+   "number": 236
+  },
+  {
+   "id": "t-237",
+   "name": "Die Hutebuchen",
+   "lat": 50.668576,
+   "lon": 10.209766,
+   "series": "touringen",
+   "number": 237
+  },
+  {
+   "id": "t-238",
+   "name": "Rastplatz Pappelallee",
+   "lat": 50.642257,
+   "lon": 10.214019,
+   "series": "touringen",
+   "number": 238
+  },
+  {
+   "id": "t-239",
+   "name": "Rastplatz und Aussichtspunkt am Glasberg",
+   "lat": 50.655152,
+   "lon": 10.230192,
+   "series": "touringen",
+   "number": 239
+  },
+  {
+   "id": "t-240",
+   "name": "Hohe Geba",
+   "lat": 50.58967,
+   "lon": 10.271559,
+   "series": "touringen",
+   "number": 240
+  },
+  {
+   "id": "t-241",
+   "name": "Panoramaliegen",
+   "lat": 50.593446,
+   "lon": 10.284002,
+   "series": "touringen",
+   "number": 241
+  },
+  {
+   "id": "t-242",
+   "name": "Teufelskanzel Extratour Gebaweg",
+   "lat": 50.600618,
+   "lon": 10.274741,
+   "series": "touringen",
+   "number": 242
+  },
+  {
+   "id": "t-243",
+   "name": "Panoramaschaukel",
+   "lat": 50.589953,
+   "lon": 10.233455,
+   "series": "touringen",
+   "number": 243
+  },
+  {
+   "id": "t-244",
+   "name": "Rastplatz Wilhelmsruh",
+   "lat": 50.569352,
+   "lon": 10.26814,
+   "series": "touringen",
+   "number": 244
+  },
+  {
+   "id": "t-245",
+   "name": "Rhönfrieden",
+   "lat": 50.583848,
+   "lon": 10.245264,
+   "series": "touringen",
+   "number": 245
+  },
+  {
+   "id": "t-246",
+   "name": "Aussichtspunkt Halsberghütte",
+   "lat": 50.534843,
+   "lon": 10.479334,
+   "series": "touringen",
+   "number": 246
+  },
+  {
+   "id": "t-247",
+   "name": "Am Paradies",
+   "lat": 50.539458,
+   "lon": 10.499807,
+   "series": "touringen",
+   "number": 247
+  },
+  {
+   "id": "t-248",
+   "name": "Krayenberg",
+   "lat": 50.530699,
+   "lon": 10.538904,
+   "series": "touringen",
+   "number": 248
+  },
+  {
+   "id": "t-249",
+   "name": "Aussichtspunkt am Köhlershügel",
+   "lat": 50.497551,
+   "lon": 10.536468,
+   "series": "touringen",
+   "number": 249
+  },
+  {
+   "id": "t-250",
+   "name": "Schutzhütte am Rankenberg",
+   "lat": 50.479624,
+   "lon": 10.516354,
+   "series": "touringen",
+   "number": 250
+  },
+  {
+   "id": "t-251",
+   "name": "Keltenstätte Widderstatt",
+   "lat": 50.48643,
+   "lon": 10.545217,
+   "series": "touringen",
+   "number": 251
+  },
+  {
+   "id": "t-252",
+   "name": "Steinsburg Oppidum Schutzhütte",
+   "lat": 50.410323,
+   "lon": 10.592542,
+   "series": "touringen",
+   "number": 252
+  },
+  {
+   "id": "t-253",
+   "name": "Schutzhütte Frankenblick",
+   "lat": 50.381171,
+   "lon": 10.588656,
+   "series": "touringen",
+   "number": 253
+  },
+  {
+   "id": "t-254",
+   "name": "Kallberg",
+   "lat": 50.57858,
+   "lon": 10.399935,
+   "series": "touringen",
+   "number": 254
+  },
+  {
+   "id": "t-255",
+   "name": "Marienplatz",
+   "lat": 50.576455,
+   "lon": 10.394002,
+   "series": "touringen",
+   "number": 255
+  },
+  {
+   "id": "t-256",
+   "name": "Fliederhain",
+   "lat": 50.564917,
+   "lon": 10.402258,
+   "series": "touringen",
+   "number": 256
+  },
+  {
+   "id": "t-257",
+   "name": "Mariechenblick",
+   "lat": 50.525168,
+   "lon": 11.740357,
+   "series": "touringen",
+   "number": 257
+  },
+  {
+   "id": "t-258",
+   "name": "Barfußpfad Wildwiese",
+   "lat": 50.525681,
+   "lon": 11.728153,
+   "series": "touringen",
+   "number": 258
+  },
+  {
+   "id": "t-259",
+   "name": "Bodenfenster",
+   "lat": 50.527898,
+   "lon": 11.737956,
+   "series": "touringen",
+   "number": 259
+  },
+  {
+   "id": "t-260",
+   "name": "Tobiashammer",
+   "lat": 50.802428,
+   "lon": 10.730821,
+   "series": "touringen",
+   "number": 260
+  },
+  {
+   "id": "t-261",
+   "name": "Gothaer Vereinshütte",
+   "lat": 50.786599,
+   "lon": 10.720629,
+   "series": "touringen",
+   "number": 261
+  },
+  {
+   "id": "t-262",
+   "name": "Lindenstein",
+   "lat": 50.797796,
+   "lon": 10.711308,
+   "series": "touringen",
+   "number": 262
+  },
+  {
+   "id": "t-263",
+   "name": "Schöne Aussicht",
+   "lat": 50.813218,
+   "lon": 10.698908,
+   "series": "touringen",
+   "number": 263
+  },
+  {
+   "id": "t-264",
+   "name": "Staumauer Ohratalsperre",
+   "lat": 50.763725,
+   "lon": 10.720737,
+   "series": "touringen",
+   "number": 264
+  },
+  {
+   "id": "t-265",
+   "name": "Salzmannfelsen",
+   "lat": 50.743193,
+   "lon": 10.725384,
+   "series": "touringen",
+   "number": 265
+  },
+  {
+   "id": "t-266",
+   "name": "Schutzhütte Ohratalsperre",
+   "lat": 50.761511,
+   "lon": 10.695756,
+   "series": "touringen",
+   "number": 266
+  },
+  {
+   "id": "t-267",
+   "name": "Munitionshaus 20t",
+   "lat": 50.794911,
+   "lon": 10.762222,
+   "series": "touringen",
+   "number": 267
+  },
+  {
+   "id": "t-268",
+   "name": "Vogelbeobachtungsstand",
+   "lat": 50.791936,
+   "lon": 10.790747,
+   "series": "touringen",
+   "number": 268
+  },
+  {
+   "id": "t-269",
+   "name": "Hutewald und Pücklerzellen",
+   "lat": 50.786791,
+   "lon": 10.778888,
+   "series": "touringen",
+   "number": 269
+  },
+  {
+   "id": "t-270",
+   "name": "Auf der Hüttstedt",
+   "lat": 50.796546,
+   "lon": 10.781476,
+   "series": "touringen",
+   "number": 270
+  },
+  {
+   "id": "t-271",
+   "name": "Teufelskanzel am Trusetaler Wasserfall",
+   "lat": 50.795534,
+   "lon": 10.416434,
+   "series": "touringen",
+   "number": 271
+  },
+  {
+   "id": "t-272",
+   "name": "Aussichtspunkt Wasserfall \"Alte Maß\"",
+   "lat": 50.794204,
+   "lon": 10.418128,
+   "series": "touringen",
+   "number": 272
+  },
+  {
+   "id": "t-273",
+   "name": "Aussichtspunkt über Trusetal",
+   "lat": 50.789552,
+   "lon": 10.41451,
+   "series": "touringen",
+   "number": 273
+  },
+  {
+   "id": "t-274",
+   "name": "Reitbahnhütte",
+   "lat": 50.82381,
+   "lon": 10.474742,
+   "series": "touringen",
+   "number": 274
+  },
+  {
+   "id": "t-275",
+   "name": "Bergahorngruppe",
+   "lat": 50.83327,
+   "lon": 10.486489,
+   "series": "touringen",
+   "number": 275
+  },
+  {
+   "id": "t-276",
+   "name": "Hörbergbrunnen",
+   "lat": 50.830541,
+   "lon": 10.469725,
+   "series": "touringen",
+   "number": 276
+  },
+  {
+   "id": "t-277",
+   "name": "Start/Ende Rennsteig in Hörschel",
+   "lat": 51.007882,
+   "lon": 10.227647,
+   "series": "touringen",
+   "number": 277
+  },
+  {
+   "id": "t-278",
+   "name": "Wartburgblick",
+   "lat": 50.974854,
+   "lon": 10.240855,
+   "series": "touringen",
+   "number": 278
+  },
+  {
+   "id": "t-279",
+   "name": "Pochteich",
+   "lat": 50.978109,
+   "lon": 10.246918,
+   "series": "touringen",
+   "number": 279
+  },
+  {
+   "id": "t-280",
+   "name": "Schloss Dermbach",
+   "lat": 50.717537,
+   "lon": 10.117074,
+   "series": "touringen",
+   "number": 280
+  },
+  {
+   "id": "t-281",
+   "name": "Emberghütte",
+   "lat": 50.725512,
+   "lon": 10.084177,
+   "series": "touringen",
+   "number": 281
+  },
+  {
+   "id": "t-282",
+   "name": "Am Baier",
+   "lat": 50.747166,
+   "lon": 10.116367,
+   "series": "touringen",
+   "number": 282
+  },
+  {
+   "id": "t-283",
+   "name": "Josupeit's Ruh",
+   "lat": 50.884317,
+   "lon": 10.153993,
+   "series": "touringen",
+   "number": 283
+  },
+  {
+   "id": "t-284",
+   "name": "Lehnhaus",
+   "lat": 50.889854,
+   "lon": 10.136417,
+   "series": "touringen",
+   "number": 284
+  },
+  {
+   "id": "t-285",
+   "name": "Am Wiesendreieck",
+   "lat": 50.88319,
+   "lon": 10.146666,
+   "series": "touringen",
+   "number": 285
+  },
+  {
+   "id": "t-286",
+   "name": "Wandertreff am Puschkinpark",
+   "lat": 50.815672,
+   "lon": 10.232354,
+   "series": "touringen",
+   "number": 286
+  },
+  {
+   "id": "t-287",
+   "name": "Aussichtspunkt Frankensteinblick",
+   "lat": 50.826457,
+   "lon": 10.243247,
+   "series": "touringen",
+   "number": 287
+  },
+  {
+   "id": "t-288",
+   "name": "Kunstruine Frankenstein",
+   "lat": 50.816773,
+   "lon": 10.264624,
+   "series": "touringen",
+   "number": 288
+  },
+  {
+   "id": "t-289",
+   "name": "Spielplatz Kohlbach",
+   "lat": 50.701407,
+   "lon": 10.009342,
+   "series": "touringen",
+   "number": 289
+  },
+  {
+   "id": "t-290",
+   "name": "Stilles Wichtelörtchen",
+   "lat": 50.704924,
+   "lon": 10.005257,
+   "series": "touringen",
+   "number": 290
+  },
+  {
+   "id": "t-291",
+   "name": "Fotowand",
+   "lat": 50.702513,
+   "lon": 9.995872,
+   "series": "touringen",
+   "number": 291,
+   "note": "Eine Fotowand vorrangig für Kinder zum Erstellen von Selfies mit \"trolligen Grüßen vom Guck- und Putschelweg\"."
+  },
+  {
+   "id": "t-292",
+   "name": "Sitzraufe im Polsambachtal",
+   "lat": 50.777362,
+   "lon": 10.20149,
+   "series": "touringen",
+   "number": 292
+  },
+  {
+   "id": "t-293",
+   "name": "Wanderhütte auf dem Pleß",
+   "lat": 50.744005,
+   "lon": 10.241545,
+   "series": "touringen",
+   "number": 293
+  },
+  {
+   "id": "t-294",
+   "name": "Sitzgruppe am Horn",
+   "lat": 50.71839,
+   "lon": 10.184097,
+   "series": "touringen",
+   "number": 294
+  },
+  {
+   "id": "t-295",
+   "name": "Rhönpaulus auf der Spur",
+   "lat": 50.698374,
+   "lon": 10.136912,
+   "series": "touringen",
+   "number": 295
+  },
+  {
+   "id": "t-296",
+   "name": "Dermbacher Hütte",
+   "lat": 50.692727,
+   "lon": 10.099606,
+   "series": "touringen",
+   "number": 296
+  },
+  {
+   "id": "t-297",
+   "name": "Rastplatz Andenhausen",
+   "lat": 50.657408,
+   "lon": 10.070246,
+   "series": "touringen",
+   "number": 297
+  },
+  {
+   "id": "t-298",
+   "name": "Streuobstwiese bei Kaltennordheim",
+   "lat": 50.626872,
+   "lon": 10.137589,
+   "series": "touringen",
+   "number": 298
+  },
+  {
+   "id": "t-299",
+   "name": "Schutzhütte Rhönklub ZV Reichenhausen",
+   "lat": 50.582119,
+   "lon": 10.094564,
+   "series": "touringen",
+   "number": 299
+  },
+  {
+   "id": "t-300",
+   "name": "Grenzturm Grabenweg",
+   "lat": 50.529736,
+   "lon": 10.066661,
+   "series": "touringen",
+   "number": 300
+  },
+  {
+   "id": "t-301",
+   "name": "Schlossplatz Geisa",
+   "lat": 50.713356,
+   "lon": 9.949763,
+   "series": "touringen",
+   "number": 301
+  },
+  {
+   "id": "t-302",
+   "name": "Wiesenfelder Sonnenplateau",
+   "lat": 50.705593,
+   "lon": 9.922118,
+   "series": "touringen",
+   "number": 302
+  },
+  {
+   "id": "t-303",
+   "name": "Geiserämter Kreuz",
+   "lat": 50.686003,
+   "lon": 9.944878,
+   "series": "touringen",
+   "number": 303
+  },
+  {
+   "id": "t-304",
+   "name": "Großer Hörselberg",
+   "lat": 50.95375,
+   "lon": 10.461434,
+   "series": "touringen",
+   "number": 304
+  },
+  {
+   "id": "t-305",
+   "name": "Kleiner Hörselberg",
+   "lat": 50.961786,
+   "lon": 10.396206,
+   "series": "touringen",
+   "number": 305
+  },
+  {
+   "id": "t-306",
+   "name": "Jesusbrünnchen",
+   "lat": 50.958112,
+   "lon": 10.449071,
+   "series": "touringen",
+   "number": 306
+  },
+  {
+   "id": "t-307",
+   "name": "Am Dreiteichsgrund",
+   "lat": 50.883787,
+   "lon": 11.275412,
+   "series": "touringen",
+   "number": 307
+  },
+  {
+   "id": "t-308",
+   "name": "Kohlgrundkanzel",
+   "lat": 50.869353,
+   "lon": 11.293311,
+   "series": "touringen",
+   "number": 308
+  },
+  {
+   "id": "t-309",
+   "name": "Kohlgrundkanzel",
+   "lat": 50.759519,
+   "lon": 10.560382,
+   "series": "touringen",
+   "number": 309
+  },
+  {
+   "id": "t-310",
+   "name": "Bollwiese",
+   "lat": 50.741965,
+   "lon": 10.544287,
+   "series": "touringen",
+   "number": 310
+  },
+  {
+   "id": "t-311",
+   "name": "Brückenfelsen",
+   "lat": 50.759235,
+   "lon": 10.521683,
+   "series": "touringen",
+   "number": 311
+  },
+  {
+   "id": "t-312",
+   "name": "Rastplatz Wildgehege",
+   "lat": 50.807191,
+   "lon": 10.615442,
+   "series": "touringen",
+   "number": 312
+  },
+  {
+   "id": "t-313",
+   "name": "Steinhauerhütte Bromacker",
+   "lat": 50.810103,
+   "lon": 10.621506,
+   "series": "touringen",
+   "number": 313
+  },
+  {
+   "id": "t-314",
+   "name": "Hammerwandbrücke",
+   "lat": 50.817534,
+   "lon": 10.636534,
+   "series": "touringen",
+   "number": 314
+  },
+  {
+   "id": "t-315",
+   "name": "Schnapsbuche",
+   "lat": 50.798565,
+   "lon": 10.568799,
+   "series": "touringen",
+   "number": 315
+  },
+  {
+   "id": "t-316",
+   "name": "Spitterfall",
+   "lat": 50.7881,
+   "lon": 10.543568,
+   "series": "touringen",
+   "number": 316
+  },
+  {
+   "id": "t-317",
+   "name": "Blockhütte an der Spitalwiese",
+   "lat": 50.788194,
+   "lon": 10.572821,
+   "series": "touringen",
+   "number": 317
+  },
+  {
+   "id": "t-318",
+   "name": "Steinernes Loch",
+   "lat": 50.780466,
+   "lon": 10.619177,
+   "series": "touringen",
+   "number": 318
+  },
+  {
+   "id": "t-319",
+   "name": "Steinernes Tor",
+   "lat": 50.766309,
+   "lon": 10.632817,
+   "series": "touringen",
+   "number": 319
+  },
+  {
+   "id": "t-320",
+   "name": "Aussichtspunkt Staumauer",
+   "lat": 50.787651,
+   "lon": 10.623235,
+   "series": "touringen",
+   "number": 320
+  },
+  {
+   "id": "t-321",
+   "name": "Naturparkinformationszentrum Spechtsbrunn",
+   "lat": 50.490508,
+   "lon": 11.266654,
+   "series": "touringen",
+   "number": 321
+  },
+  {
+   "id": "t-322",
+   "name": "Infotafel am Altjäger-Moor",
+   "lat": 50.48672,
+   "lon": 11.270796,
+   "series": "touringen",
+   "number": 322
+  },
+  {
+   "id": "t-323",
+   "name": "Gedenkstein Alte Heer- und Handelsstraße",
+   "lat": 50.481311,
+   "lon": 11.250505,
+   "series": "touringen",
+   "number": 323
+  },
+  {
+   "id": "t-324",
+   "name": "Abzweig Fabrikantensteig und Glasbläserpfad",
+   "lat": 50.443382,
+   "lon": 11.150779,
+   "series": "touringen",
+   "number": 324
+  },
+  {
+   "id": "t-325",
+   "name": "Wiefelsburg",
+   "lat": 50.415183,
+   "lon": 11.157318,
+   "series": "touringen",
+   "number": 325
+  },
+  {
+   "id": "t-326",
+   "name": "Ehemalige Hößrichsmühle",
+   "lat": 50.379626,
+   "lon": 11.170848,
+   "series": "touringen",
+   "number": 326
+  },
+  {
+   "id": "t-327",
+   "name": "Bratwurst-Eiche",
+   "lat": 50.307547,
+   "lon": 10.767545,
+   "series": "touringen",
+   "number": 327
+  },
+  {
+   "id": "t-328",
+   "name": "Hoher Stein",
+   "lat": 50.293966,
+   "lon": 10.767578,
+   "series": "touringen",
+   "number": 328
+  },
+  {
+   "id": "t-329",
+   "name": "Blühwiese",
+   "lat": 50.292096,
+   "lon": 10.770834,
+   "series": "touringen",
+   "number": 329
+  },
+  {
+   "id": "t-330",
+   "name": "Mehrgenerationenhaus \"Alter Bahnhof\"",
+   "lat": 50.283041,
+   "lon": 10.727123,
+   "series": "touringen",
+   "number": 330
+  },
+  {
+   "id": "t-331",
+   "name": "Grünes Haus",
+   "lat": 50.282383,
+   "lon": 10.764525,
+   "series": "touringen",
+   "number": 331
+  },
+  {
+   "id": "t-332",
+   "name": "Bienenweide Burgberg Heldburg",
+   "lat": 50.289483,
+   "lon": 10.730632,
+   "series": "touringen",
+   "number": 332
+  },
+  {
+   "id": "t-333",
+   "name": "Rottenbachgraben",
+   "lat": 50.340523,
+   "lon": 11.119507,
+   "series": "touringen",
+   "number": 333
+  },
+  {
+   "id": "t-334",
+   "name": "Frankenmaas",
+   "lat": 50.353648,
+   "lon": 11.130035,
+   "series": "touringen",
+   "number": 334
+  },
+  {
+   "id": "t-335",
+   "name": "Zwischen Gebrannter Brücke und Ebersdorf",
+   "lat": 50.333819,
+   "lon": 11.151106,
+   "series": "touringen",
+   "number": 335
+  },
+  {
+   "id": "t-336",
+   "name": "Burg Scharfenstein",
+   "lat": 51.363464,
+   "lon": 10.266452,
+   "series": "touringen",
+   "number": 336
+  },
+  {
+   "id": "t-337",
+   "name": "Schöne Aussicht Herrenberg",
+   "lat": 51.376385,
+   "lon": 10.226621,
+   "series": "touringen",
+   "number": 337
+  },
+  {
+   "id": "t-338",
+   "name": "Kapelle Steinhagen",
+   "lat": 51.365705,
+   "lon": 10.229244,
+   "series": "touringen",
+   "number": 338
+  },
+  {
+   "id": "t-339",
+   "name": "Am Tor der Burg Hahnstein",
+   "lat": 51.338903,
+   "lon": 9.940815,
+   "series": "touringen",
+   "number": 339
+  },
+  {
+   "id": "t-340",
+   "name": "Friesenbachweiher",
+   "lat": 51.33646,
+   "lon": 9.94299,
+   "series": "touringen",
+   "number": 340
+  },
+  {
+   "id": "t-341",
+   "name": "Lindewerrablick",
+   "lat": 51.326994,
+   "lon": 9.948158,
+   "series": "touringen",
+   "number": 341
+  },
+  {
+   "id": "t-342",
+   "name": "Grenzlandmuseum Teistungen",
+   "lat": 51.482828,
+   "lon": 10.246189,
+   "series": "touringen",
+   "number": 342
+  },
+  {
+   "id": "t-343",
+   "name": "Sonnenstein Skywalk",
+   "lat": 51.497335,
+   "lon": 10.38455,
+   "series": "touringen",
+   "number": 343
+  },
+  {
+   "id": "t-344",
+   "name": "Paulinenturm",
+   "lat": 50.902285,
+   "lon": 11.300079,
+   "series": "touringen",
+   "number": 344
+  },
+  {
+   "id": "t-345",
+   "name": "Carolinenturm",
+   "lat": 50.892962,
+   "lon": 11.364974,
+   "series": "touringen",
+   "number": 345
+  },
+  {
+   "id": "t-346",
+   "name": "Hainturm",
+   "lat": 50.941079,
+   "lon": 11.365247,
+   "series": "touringen",
+   "number": 346
+  },
+  {
+   "id": "t-347",
+   "name": "Wanderhütte am \"Schwarzen Stock\"",
+   "lat": 50.739028,
+   "lon": 10.300311,
+   "series": "touringen",
+   "number": 347
+  },
+  {
+   "id": "t-348",
+   "name": "Burg Frankenberg",
+   "lat": 50.729581,
+   "lon": 10.29533,
+   "series": "touringen",
+   "number": 348
+  },
+  {
+   "id": "t-349",
+   "name": "Gaststätte \"Rhönpforte\"",
+   "lat": 50.751954,
+   "lon": 10.311474,
+   "series": "touringen",
+   "number": 349
+  },
+  {
+   "id": "t-350",
+   "name": "Himmelsteiche",
+   "lat": 50.652275,
+   "lon": 11.771405,
+   "series": "touringen",
+   "number": 350
+  },
+  {
+   "id": "t-351",
+   "name": "Große Hasenhöhe",
+   "lat": 50.661189,
+   "lon": 11.772471,
+   "series": "touringen",
+   "number": 351
+  },
+  {
+   "id": "t-352",
+   "name": "Pfahlhaus",
+   "lat": 50.647606,
+   "lon": 11.772058,
+   "series": "touringen",
+   "number": 352
+  },
+  {
+   "id": "t-353",
+   "name": "Parkplatz Friedensburg",
+   "lat": 50.565086,
+   "lon": 11.46131,
+   "series": "touringen",
+   "number": 353
+  },
+  {
+   "id": "t-354",
+   "name": "Märchenpavillon Ernst-Pabst-Höhe",
+   "lat": 50.562724,
+   "lon": 11.46069,
+   "series": "touringen",
+   "number": 354
+  },
+  {
+   "id": "t-355",
+   "name": "Naturparkhaus",
+   "lat": 50.556395,
+   "lon": 11.464144,
+   "series": "touringen",
+   "number": 355
+  },
+  {
+   "id": "t-356",
+   "name": "Wandslebhütte",
+   "lat": 50.562031,
+   "lon": 11.442923,
+   "series": "touringen",
+   "number": 356
+  },
+  {
+   "id": "t-357",
+   "name": "Gustav-Fehler-Höhe",
+   "lat": 50.56106,
+   "lon": 11.453841,
+   "series": "touringen",
+   "number": 357
+  },
+  {
+   "id": "t-358",
+   "name": "Kaiser-Friedrich-Turm",
+   "lat": 50.559989,
+   "lon": 11.456697,
+   "series": "touringen",
+   "number": 358
+  },
+  {
+   "id": "t-359",
+   "name": "Besucherbergwerk",
+   "lat": 50.644138,
+   "lon": 11.469623,
+   "series": "touringen",
+   "number": 359
+  },
+  {
+   "id": "t-360",
+   "name": "Pochwerk Kamsdorf",
+   "lat": 50.637561,
+   "lon": 11.453646,
+   "series": "touringen",
+   "number": 360
+  },
+  {
+   "id": "t-361",
+   "name": "Rastplatz am Lastweg",
+   "lat": 50.6321,
+   "lon": 11.439948,
+   "series": "touringen",
+   "number": 361
+  },
+  {
+   "id": "t-362",
+   "name": "Burgwenden - Am Finnberg",
+   "lat": 51.224277,
+   "lon": 11.309169,
+   "series": "touringen",
+   "number": 362
+  },
+  {
+   "id": "t-363",
+   "name": "Ostramondra Pauls Teich",
+   "lat": 51.212774,
+   "lon": 11.341437,
+   "series": "touringen",
+   "number": 363
+  },
+  {
+   "id": "t-364",
+   "name": "Rothenberga Kirschberg",
+   "lat": 51.190677,
+   "lon": 11.409986,
+   "series": "touringen",
+   "number": 364
+  },
+  {
+   "id": "t-365",
+   "name": "Witterda",
+   "lat": 51.027809,
+   "lon": 10.878032,
+   "series": "touringen",
+   "number": 365
+  },
+  {
+   "id": "t-366",
+   "name": "Kleinfahner",
+   "lat": 51.034604,
+   "lon": 10.848519,
+   "series": "touringen",
+   "number": 366
+  },
+  {
+   "id": "t-367",
+   "name": "Döllstädt Jägerhütte",
+   "lat": 51.06042,
+   "lon": 10.784003,
+   "series": "touringen",
+   "number": 367
+  },
+  {
+   "id": "t-368",
+   "name": "Weiße Hütte",
+   "lat": 51.058791,
+   "lon": 10.755896,
+   "series": "touringen",
+   "number": 368
+  },
+  {
+   "id": "t-369",
+   "name": "Schwimmbad Burgtonna",
+   "lat": 51.065013,
+   "lon": 10.724989,
+   "series": "touringen",
+   "number": 369
+  },
+  {
+   "id": "t-370",
+   "name": "Ullrichs Ruh",
+   "lat": 51.172623,
+   "lon": 11.430701,
+   "series": "touringen",
+   "number": 370
+  },
+  {
+   "id": "t-371",
+   "name": "Burgberg",
+   "lat": 51.178421,
+   "lon": 11.421653,
+   "series": "touringen",
+   "number": 371
+  },
+  {
+   "id": "t-372",
+   "name": "Wallanlage",
+   "lat": 51.18173,
+   "lon": 11.422667,
+   "series": "touringen",
+   "number": 372
+  },
+  {
+   "id": "t-373",
+   "name": "Funkenburg Westgreußen",
+   "lat": 51.23904,
+   "lon": 10.914009,
+   "series": "touringen",
+   "number": 373
+  },
+  {
+   "id": "t-374",
+   "name": "Steinrinne Bilzingsleben",
+   "lat": 51.272887,
+   "lon": 11.059008,
+   "series": "touringen",
+   "number": 374
+  },
+  {
+   "id": "t-375",
+   "name": "Schloss und Renaissancegarten Kannawurf",
+   "lat": 51.270396,
+   "lon": 11.135805,
+   "series": "touringen",
+   "number": 375
+  },
+  {
+   "id": "t-376",
+   "name": "Runneburg Weißensee",
+   "lat": 51.20033,
+   "lon": 11.06294,
+   "series": "touringen",
+   "number": 376
+  },
+  {
+   "id": "t-377",
+   "name": "Historisch Technisches Museum Sömmerda",
+   "lat": 51.164839,
+   "lon": 11.115823,
+   "series": "touringen",
+   "number": 377
+  },
+  {
+   "id": "t-378",
+   "name": "Aktiv & Vital Hotel",
+   "lat": 50.702076,
+   "lon": 10.448931,
+   "series": "touringen",
+   "number": 378
+  },
+  {
+   "id": "t-379",
+   "name": "Roßbachhütte",
+   "lat": 50.708309,
+   "lon": 10.438084,
+   "series": "touringen",
+   "number": 379
+  },
+  {
+   "id": "t-380",
+   "name": "Vereinsheim Hundesportler",
+   "lat": 50.711898,
+   "lon": 10.442691,
+   "series": "touringen",
+   "number": 380
+  },
+  {
+   "id": "t-381",
+   "name": "Hinterm Schloss",
+   "lat": 50.723,
+   "lon": 10.457352,
+   "series": "touringen",
+   "number": 381
+  },
+  {
+   "id": "t-382",
+   "name": "Hochofenmuseum \"Neue Hütte\"",
+   "lat": 50.74864,
+   "lon": 10.47094,
+   "series": "touringen",
+   "number": 382
+  },
+  {
+   "id": "t-383",
+   "name": "Besucherbergwerk \"Finstertal\"",
+   "lat": 50.734874,
+   "lon": 10.504544,
+   "series": "touringen",
+   "number": 383
+  },
+  {
+   "id": "t-384",
+   "name": "Naturparktor Waldauer Höhe",
+   "lat": 50.512393,
+   "lon": 10.813648,
+   "series": "touringen",
+   "number": 384
+  },
+  {
+   "id": "t-385",
+   "name": "Gasthaus Schilling",
+   "lat": 50.519698,
+   "lon": 10.797797,
+   "series": "touringen",
+   "number": 385
+  },
+  {
+   "id": "t-386",
+   "name": "Rastplatz Schwarze Kuppe",
+   "lat": 50.503333,
+   "lon": 10.802851,
+   "series": "touringen",
+   "number": 386
+  },
+  {
+   "id": "t-387",
+   "name": "Schutzhütte Ansbachtal",
+   "lat": 50.516871,
+   "lon": 10.824519,
+   "series": "touringen",
+   "number": 387
+  },
+  {
+   "id": "t-388",
+   "name": "Ibergwarte",
+   "lat": 51.36174,
+   "lon": 10.149133,
+   "series": "touringen",
+   "number": 388
+  },
+  {
+   "id": "t-389",
+   "name": "Im kleinen Paradies",
+   "lat": 51.362802,
+   "lon": 10.110379,
+   "series": "touringen",
+   "number": 389
+  },
+  {
+   "id": "t-390",
+   "name": "Klöppelsklus",
+   "lat": 51.360443,
+   "lon": 10.127023,
+   "series": "touringen",
+   "number": 390
+  },
+  {
+   "id": "t-391",
+   "name": "Warteberg",
+   "lat": 51.322612,
+   "lon": 10.187059,
+   "series": "touringen",
+   "number": 391
+  },
+  {
+   "id": "t-392",
+   "name": "Antoniuskapelle",
+   "lat": 51.339727,
+   "lon": 10.187309,
+   "series": "touringen",
+   "number": 392
+  },
+  {
+   "id": "t-393",
+   "name": "Kirche St. Cosmas & Damian Geisleden",
+   "lat": 51.352156,
+   "lon": 10.195744,
+   "series": "touringen",
+   "number": 393
+  },
+  {
+   "id": "t-394",
+   "name": "Brockenblick",
+   "lat": 51.379441,
+   "lon": 10.168369,
+   "series": "touringen",
+   "number": 394
+  },
+  {
+   "id": "t-395",
+   "name": "Dün-Kreuz bei Heiligenstadt",
+   "lat": 51.375599,
+   "lon": 10.15979,
+   "series": "touringen",
+   "number": 395
+  },
+  {
+   "id": "t-396",
+   "name": "Dachstal",
+   "lat": 51.37045,
+   "lon": 10.167401,
+   "series": "touringen",
+   "number": 396
+  },
+  {
+   "id": "t-397",
+   "name": "Sagentafel Jungfrau",
+   "lat": 50.682081,
+   "lon": 10.640799,
+   "series": "touringen",
+   "number": 397
+  },
+  {
+   "id": "t-398",
+   "name": "Sagentafel Schatz",
+   "lat": 50.681328,
+   "lon": 10.638702,
+   "series": "touringen",
+   "number": 398
+  },
+  {
+   "id": "t-399",
+   "name": "Ruppberggipfel",
+   "lat": 50.684066,
+   "lon": 10.639079,
+   "series": "touringen",
+   "number": 399
+  },
+  {
+   "id": "t-400",
+   "name": "Sumsel-Hütte",
+   "lat": 50.589802,
+   "lon": 11.343588,
+   "series": "touringen",
+   "number": 400
+  },
+  {
+   "id": "t-401",
+   "name": "Baba-Jaga-Hütte",
+   "lat": 50.605722,
+   "lon": 11.365509,
+   "series": "touringen",
+   "number": 401
+  },
+  {
+   "id": "t-402",
+   "name": "Wabl-Hütte",
+   "lat": 50.61271,
+   "lon": 11.380322,
+   "series": "touringen",
+   "number": 402
+  },
+  {
+   "id": "t-403",
+   "name": "Schutzhütte \"Vogelgrund\"",
+   "lat": 50.986539,
+   "lon": 11.72061,
+   "series": "touringen",
+   "number": 403
+  },
+  {
+   "id": "t-404",
+   "name": "Schutzhütte \"An den Kastanien\"",
+   "lat": 50.976406,
+   "lon": 11.744584,
+   "series": "touringen",
+   "number": 404
+  },
+  {
+   "id": "t-405",
+   "name": "Schutzhütte \"Hohe Straße\"",
+   "lat": 50.982289,
+   "lon": 11.702017,
+   "series": "touringen",
+   "number": 405
+  },
+  {
+   "id": "t-406",
+   "name": "Auto",
+   "lat": 50.767067,
+   "lon": 10.914957,
+   "series": "touringen",
+   "number": 406
+  },
+  {
+   "id": "t-407",
+   "name": "Wal",
+   "lat": 50.769139,
+   "lon": 10.911989,
+   "series": "touringen",
+   "number": 407
+  },
+  {
+   "id": "t-408",
+   "name": "Tafel",
+   "lat": 50.765174,
+   "lon": 10.912422,
+   "series": "touringen",
+   "number": 408
+  },
+  {
+   "id": "t-409",
+   "name": "Saalleitenhütte",
+   "lat": 50.738558,
+   "lon": 11.488576,
+   "series": "touringen",
+   "number": 409
+  },
+  {
+   "id": "t-410",
+   "name": "Bucheneck",
+   "lat": 50.735851,
+   "lon": 11.498533,
+   "series": "touringen",
+   "number": 410
+  },
+  {
+   "id": "t-411",
+   "name": "Schutzhütte Spechtschmiede",
+   "lat": 50.739073,
+   "lon": 11.505359,
+   "series": "touringen",
+   "number": 411
+  },
+  {
+   "id": "t-412",
+   "name": "Sportplatz Großkochberg",
+   "lat": 50.778991,
+   "lon": 11.356387,
+   "series": "touringen",
+   "number": 412
+  },
+  {
+   "id": "t-413",
+   "name": "Am Waldesrand",
+   "lat": 50.782658,
+   "lon": 11.347482,
+   "series": "touringen",
+   "number": 413
+  },
+  {
+   "id": "t-414",
+   "name": "Streuobstwiese bei Kochberg",
+   "lat": 50.778307,
+   "lon": 11.34267,
+   "series": "touringen",
+   "number": 414
+  },
+  {
+   "id": "t-415",
+   "name": "Rastplatz Wüstung Benndorf",
+   "lat": 50.739809,
+   "lon": 11.395795,
+   "series": "touringen",
+   "number": 415
+  },
+  {
+   "id": "t-416",
+   "name": "Rastplatz am Dorfbrunnen Oberhasel",
+   "lat": 50.735161,
+   "lon": 11.37713,
+   "series": "touringen",
+   "number": 416
+  },
+  {
+   "id": "t-417",
+   "name": "Rastplatz auf der Blöschitz",
+   "lat": 50.73234,
+   "lon": 11.3796,
+   "series": "touringen",
+   "number": 417
+  },
+  {
+   "id": "t-418",
+   "name": "Thüringer Landhotel Edelhof",
+   "lat": 50.722483,
+   "lon": 11.416277,
+   "series": "touringen",
+   "number": 418
+  },
+  {
+   "id": "t-419",
+   "name": "Kreuzung Schustersteig",
+   "lat": 50.706123,
+   "lon": 11.417564,
+   "series": "touringen",
+   "number": 419
+  },
+  {
+   "id": "t-420",
+   "name": "Drei Kienbäume",
+   "lat": 50.696058,
+   "lon": 11.433794,
+   "series": "touringen",
+   "number": 420
+  },
+  {
+   "id": "t-421",
+   "name": "Kuhbrunnen",
+   "lat": 51.437491,
+   "lon": 10.544567,
+   "series": "touringen",
+   "number": 421
+  },
+  {
+   "id": "t-422",
+   "name": "Mönchborn",
+   "lat": 51.450175,
+   "lon": 10.532867,
+   "series": "touringen",
+   "number": 422
+  },
+  {
+   "id": "t-423",
+   "name": "Vogelbergklippen",
+   "lat": 51.43212,
+   "lon": 10.56788,
+   "series": "touringen",
+   "number": 423
+  },
+  {
+   "id": "t-424",
+   "name": "Dünkreuz Deuna",
+   "lat": 51.344581,
+   "lon": 10.467993,
+   "series": "touringen",
+   "number": 424
+  },
+  {
+   "id": "t-425",
+   "name": "Mühlburg",
+   "lat": 50.868921,
+   "lon": 10.831715,
+   "series": "touringen",
+   "number": 425
+  },
+  {
+   "id": "t-426",
+   "name": "Veste Wachsenburg",
+   "lat": 50.858576,
+   "lon": 10.876492,
+   "series": "touringen",
+   "number": 426
+  },
+  {
+   "id": "t-427",
+   "name": "Burg Gleichen",
+   "lat": 50.880733,
+   "lon": 10.839063,
+   "series": "touringen",
+   "number": 427
+  },
+  {
+   "id": "t-428",
+   "name": "Platz der Pfadfinder Apolda",
+   "lat": 51.003738,
+   "lon": 11.511535,
+   "series": "touringen",
+   "number": 428
+  },
+  {
+   "id": "t-429",
+   "name": "Casparibank Buchfart",
+   "lat": 50.895994,
+   "lon": 11.352175,
+   "series": "touringen",
+   "number": 429
+  },
+  {
+   "id": "t-430",
+   "name": "Vollradisroda \"An der Spitze\"",
+   "lat": 50.913321,
+   "lon": 11.50803,
+   "series": "touringen",
+   "number": 430
+  },
+  {
+   "id": "n-12862046318",
+   "name": "12 Apostel",
+   "lat": 50.70909,
+   "lon": 10.627529,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13246238430",
+   "name": "Ausblick Wenigentaft",
+   "lat": 50.770489,
+   "lon": 9.933668,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13343009656",
+   "name": "Bronzeteufel",
+   "lat": 51.331339,
+   "lon": 9.970225,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13427467700",
+   "name": "Haus des Gastes",
+   "lat": 51.56564,
+   "lon": 10.834226,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13246298557",
+   "name": "Hünenburg",
+   "lat": 51.109313,
+   "lon": 10.451108,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13569210221",
+   "name": "Obstpavillion am Schlachtenberg",
+   "lat": 51.367696,
+   "lon": 11.106476,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13403960967",
+   "name": "Stutenhauswiese",
+   "lat": 50.58733,
+   "lon": 10.783413,
+   "series": "naturschaetze"
+  },
+  {
+   "id": "n-13246298556",
+   "name": "Urwaldpfad",
+   "lat": 50.556669,
+   "lon": 11.462756,
+   "series": "naturschaetze"
+  }
+ ]
+}
